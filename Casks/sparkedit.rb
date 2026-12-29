@@ -1,6 +1,6 @@
 cask "sparkedit" do
-  version "2.1.2,370"
-  sha256 "e37fba3f8ebd9b154b84338f3b081c400ac2ec1acf8df8ba06b0c789a5039edf"
+  version "2.1.3,376"
+  sha256 "cc0a7bdf9065b1f7478e0e13eabe5fd5272948b748944fefb9d957acec0d0ba4"
 
   url "https://github.com/siriokds/homebrew-tap/releases/download/sparkedit-#{version.csv.first}-#{version.csv.second}/SparkEdit-#{version.csv.first}-#{version.csv.second}.zip"
   name "SparkEdit"
